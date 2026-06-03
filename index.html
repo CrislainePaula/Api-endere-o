@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de Endereço</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+      <h1>Consulta de Endereço</h1>
+      <p>Digite um CEP para buscar o endereço usando uma API externa.</p>
+
+      <label for="cep">CEP:</label>
+      <input type="text" id="cep" placeholder="Exemplo: 01001000">
+
+      <button id="btnBuscar">Buscar endereço</button>
+
+      <div id="mensagem" class="mensagem"></div>
+
+      <label for="rua">Rua:</label>
+      <input type="text" id="rua" readonly>
+
+      <label for="bairro">Bairro:</label>
+      <input type="text" id="bairro" readonly>
+
+      <label for="cidade">Cidade:</label>
+      <input type="text" id="cidade" readonly>
+
+      <label for="estado">Estado:</label>
+      <input type="text" id="estado" readonly>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
